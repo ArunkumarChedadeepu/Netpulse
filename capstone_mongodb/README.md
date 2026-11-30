@@ -13,6 +13,25 @@ python -m uvicorn app.main:app --reload
 
 Open http://127.0.0.1:8000/docs.
 
+## React frontend
+
+Start the backend, then in a second terminal:
+
+```bash
+cd frontend
+npm install
+cp .env.example .env
+npm run dev
+```
+
+Open http://localhost:5173. The frontend displays API health, lists and registers
+devices, updates device status, and shows alerts. Set `VITE_API_BASE_URL` in
+`frontend/.env` to point it at a different API URL. Set the backend
+`CORS_ORIGINS` environment variable to a comma-separated list of allowed browser
+origins if the frontend is served from somewhere other than `http://localhost:5173`.
+
+Build the frontend with `cd frontend && npm run build`.
+
 ## Test
 
 ```bash
