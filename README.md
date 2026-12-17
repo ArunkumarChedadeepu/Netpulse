@@ -1,5 +1,7 @@
 # NetPulse
 
+See [DOCUMENTATION.md](DOCUMENTATION.md) for an index of every folder and its documentation guide.
+
 A small modular FastAPI network-device monitoring API. Device and alert state is
 stored in MySQL and persists across application restarts. The API does not
 contact or probe real devices.

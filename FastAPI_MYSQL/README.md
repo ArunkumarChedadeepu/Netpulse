@@ -1,5 +1,7 @@
 # NetPulse FastAPI + SQLAlchemy Lab
 
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete folder guide.
+
 A small asynchronous REST API for registering network devices and tracking status-change alerts. It demonstrates FastAPI, SQLAlchemy 2.0 async sessions, Pydantic v2 schemas, transactional writes, and eager loading of related records.
 
 ## At a Glance

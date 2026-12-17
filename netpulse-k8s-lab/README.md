@@ -2,6 +2,8 @@
 
 A complete Docker and Kubernetes lab for the NetPulse network operations dashboard.
 
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete architecture, setup, operations, and troubleshooting guide.
+
 ## Project structure
 
 - `backend/`: FastAPI API

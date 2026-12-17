@@ -1,5 +1,7 @@
 # Netpulse Device API
 
+See [DOCUMENTATION.md](DOCUMENTATION.md) for the complete folder guide.
+
 A modular FastAPI device registry with an in-memory repository by default and optional MongoDB persistence.
 
 ## Start
