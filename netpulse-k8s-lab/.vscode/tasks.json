@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build NetPulse images",
+			"type": "shell",
+			"command": "docker build -t netpulse-backend:v1 ./backend && docker build -t netpulse-frontend:v1 ./frontend && docker build -t netpulse-poller:v1 ./poller",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

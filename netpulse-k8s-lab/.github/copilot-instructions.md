@@ -1,0 +1,5 @@
+- NetPulse is a Docker and Kubernetes capstone workspace.
+- Keep service names and ports consistent: backend `8000`, frontend `80`, PostgreSQL `5432`.
+- The frontend uses Vite and proxies `/api/*` to `http://netpulse-backend:8000` through Nginx.
+- Keep Kubernetes resources in the `netpulse` namespace.
+- Load local images into Minikube with `minikube image load` instead of pushing them to a registry.
